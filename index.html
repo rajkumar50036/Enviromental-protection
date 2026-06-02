@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>EcoShield | Protecting Nature for Future Generations</title>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+  <link rel="stylesheet" href="./style.css"/>
+</head>
+<body>
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="sticky-header">
+    <div class="container nav-container">
+      <a class="logo" href="./index.html">EcoShield</a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="./index.html" class="active">Home</a></li>
+          <li><a href="./programs.html">Programs</a></li>
+          <li><a href="./impact.html">Impact</a></li>
+          <li><a href="./about.html">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-secondary">Volunteer</button>
+        <button class="btn btn-accent">Donate Now</button>
+      </div>
+
+      <!-- Hamburger toggle for mobile -->
+      <button class="mobile-nav-toggle" aria-expanded="false" aria-label="Toggle Navigation">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay Menu -->
+  <div class="mobile-menu-overlay">
+    <ul class="mobile-menu-links">
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./programs.html">Programs</a></li>
+      <li><a href="./impact.html">Impact</a></li>
+      <li><a href="./about.html">About</a></li>
+    </ul>
+    <div class="mobile-menu-actions">
+      <button class="btn btn-white">Volunteer</button>
+      <button class="btn btn-accent">Donate Now</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- Full-width Parallax Hero Section -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-bg-container">
+        <img alt="Temperate rainforest canopy looking up with golden light rays" class="hero-bg" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=2560&q=80"/>
+      </div>
+      <div class="container hero-content">
+        <span class="hero-tag label-caps">25 Years of Protection</span>
+        <h1 class="title-xl">Protecting Nature for Future Generations</h1>
+        <p class="body-lg">We are a global movement dedicated to restoring vital ecosystems and securing a sustainable future through science-led conservation and community action.</p>
+        <div class="hero-buttons">
+          <button class="btn btn-accent">Donate Now</button>
+          <button class="btn btn-white">Join Our Mission</button>
+          <button class="btn btn-outline-white">Volunteer</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact Statistics Ticker -->
+    <section class="stats-ticker">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <p class="stats-display stat-num" data-value="12M+">0</p>
+            <p class="label-caps stat-label">Trees Planted Globally</p>
+          </div>
+          <div class="stat-item">
+            <p class="stats-display stat-num" data-value="450k">0</p>
+            <p class="label-caps stat-label">Tons of CO2 Reduced</p>
+          </div>
+          <div class="stat-item">
+            <p class="stats-display stat-num" data-value="85+">0</p>
+            <p class="label-caps stat-label">Species Protected</p>
+          </div>
+          <div class="stat-item">
+            <p class="stats-display stat-num" data-value="2.4M">0</p>
+            <p class="label-caps stat-label">Acres Reforested</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Initiatives (Bento Grid) -->
+    <section class="section-gap">
+      <div class="container">
+        <div class="bento-header reveal-fade">
+          <div>
+            <span class="label-caps section-tag">Our Actions</span>
+            <h2 class="title-lg">Global Initiatives for a Thriving Planet</h2>
+          </div>
+          <a class="label-caps" href="./programs.html" style="color: var(--color-primary); border-bottom: 2px solid var(--color-primary); padding-bottom: 4px; text-decoration: none;">Explore All Programs</a>
+        </div>
+        
+        <div class="bento-grid reveal-stagger">
+          <!-- Large Feature Card -->
+          <a class="bento-card bento-card-lg" href="./programs.html">
+            <img alt="Aerial reforestation planting saplings landscape" class="bento-card-bg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHjv4ihSEmBx-4VjJKNIMsMeRPKzmQl_s7Rp0gEVFfDeScarUwDzhVGktXk_9z_M-TFBi8PGVa2UbtaR4oWUZRnopnvgko-0aH3mDdvmTpGxygw9CA69tRAN9G3BnSlhCzbqyVpfNy2xOgooULgOimftoTT8_sMMVIE_ibTlqG16EaZn48oPWaxFxI_xPa1cPIb7TKWYOsd3XJLMKxDweKoDC6U9cV9dKfe-ReRQB1x2WrRj3nQ7R7x_9vrX08EUaUToXoTk80Gw"/>
+            <div class="bento-gradient"></div>
+            <div class="bento-card-content">
+              <h3 class="title-md bento-card-title">The Billion Tree Project</h3>
+              <p class="bento-card-desc">Restoring biodiversity hotspots across six continents through localized, native tree planting programs.</p>
+              
+              <!-- Custom Animated Progress Bar -->
+              <div class="progress-bar-container">
+                <div class="progress-bar-fill" data-percentage="72"></div>
+              </div>
+              <div class="progress-bar-labels">
+                <span>720k Trees Planted</span>
+                <span>Goal: 1M</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Secondary Feature Card -->
+          <a class="bento-card bento-card-sm1" href="./programs.html">
+            <img alt="Giant Panda in bamboo forest mountain habitat" class="bento-card-bg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxQ93Z8sWKo-JlAWP36goP8COke68j9plzBiQ6LzGaP39LHwXhvgecVf_YnYnwsv5V5AYpdNJEOktUTWzoqrx8gJTjrHLn75hnWjRfq7zWYdRj1WHtKSu8-7WVreGt_z_qJZr0Mp97ZS9HTgjAN71lbU196dj1R68JaXn5Tkatr0XYK2UWlow_Qk3B5PUl8qc9MGbD2QtwSAyZEro5dlImAOugkEDm4h8PvNdEQ4V3HXG2-xiarkfIE-O1fvcANC2UilxMUjAm_A"/>
+            <div class="bento-gradient"></div>
+            <div class="bento-card-content">
+              <h3 class="title-md bento-card-title">Wildlife Corridors</h3>
+              <p class="bento-card-desc">Protecting endangered species by securing safe migratory pathways.</p>
+            </div>
+          </a>
+
+          <!-- Tertiary Feature Card -->
+          <a class="bento-card bento-card-sm2" href="./programs.html">
+            <img alt="Solar-powered ocean cleanup vessel operating in turquoise bay reef" class="bento-card-bg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQ2hKvxT6VLU3NFaHpetzuvhsLLY556OHy3o_KTASHrfgFnxxAp3-HvQNVG90Xvwzn2FPLRXSVmdV6VZcQv1LGlN00cYOaEL_kjHMUlggq0FxhMI6KfBjFQUYGbcvQC1Rwkc3ENFD6EEMOEvxaREnpmzksTw4qYzydyUAMHsmJHu60FEh81PCKi4JKEQbJ9JmDQGUiX0b0WM24Ftuq7UB8uQ1of16iK0b0VC4sL4mCWWYNvE52tCCL83BVEdrDSdq3-WFjlb6NtQ"/>
+            <div class="bento-gradient"></div>
+            <div class="bento-card-content">
+              <h3 class="title-md bento-card-title">Ocean Shield</h3>
+              <p class="bento-card-desc">Advanced filtration and community clean-up initiatives for marine health.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Success Stories (Side-by-side) -->
+    <section class="testimonials-section">
+      <div class="container">
+        <div class="testimonial-wrapper">
+          <div class="reveal-slide-left" style="position: relative;">
+            <div class="testimonial-img-container">
+              <img alt="Sarah Jenkins smiling in reclaimed grasslands" class="testimonial-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBb_DkSH6MREoIpOFDeF2Gyb3A4Uki5wpHTIiG_nM2yu1jhNtaVBWMRhe54jT5kz_aAqo7JhttCuBIFZ0yIRsbqba3aoJXx_qe2KI8PvcTlKXZManV9RSboFKFb2EK3VLB54vioO-O20WY_Tf26xmvw6I5VnLAcTPzR-ZgqKDWJee9RJ6xin2tgnF4Z3MzEPRxm4bQqF-yPOPLM9n6NVvPcsYLKENMoaIszzK3XviAwbsByv1MUUevGaI8olBdhudqPTMR-lhYQw"/>
+            </div>
+            <div class="testimonial-glow-1"></div>
+            <div class="testimonial-glow-2"></div>
+          </div>
+          
+          <div class="reveal-slide-right">
+            <span class="label-caps section-tag" style="margin-bottom: 1.5rem; display: inline-block;">Real Impact</span>
+            <h2 class="title-lg" style="margin-bottom: 2rem;">Voices from the Field</h2>
+            
+            <p class="testimonial-quote">"Thanks to the support of EcoShield, our village was able to transition to sustainable farming methods. Not only did our crop yields improve, but the local river is cleaner than it has been in decades."</p>
+            
+            <div>
+              <p class="label-caps testimonial-author-name">Sarah Jenkins</p>
+              <p class="body-md testimonial-author-title">Community Leader, Blue Valley Project</p>
+            </div>
+            
+            <div class="testimonial-controls">
+              <button class="control-btn prev" aria-label="Previous Success Story">
+                <span class="material-symbols-outlined">chevron_left</span>
+              </button>
+              <button class="control-btn next" aria-label="Next Success Story">
+                <span class="material-symbols-outlined">chevron_right</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest News -->
+    <section class="section-gap">
+      <div class="container">
+        <div class="bento-header reveal-fade">
+          <div>
+            <span class="label-caps section-tag">The Ticker</span>
+            <h2 class="title-lg">Latest News &amp; Research</h2>
+          </div>
+          <button class="btn btn-secondary" style="border: none; padding: 0; background: none; display: flex; align-items: center; gap: 0.5rem;">
+            View Newsroom <span class="material-symbols-outlined" style="font-size: 1.1rem;">arrow_forward</span>
+          </button>
+        </div>
+
+        <div class="news-grid reveal-stagger">
+          <!-- News Card 1 -->
+          <a class="news-card" href="#">
+            <div class="news-img-wrapper">
+              <img alt="Scientist examining seedling in sterile high-tech laboratory" class="news-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsEqPCEXCq-RS6-mcTldZQ_Wy_FpI9UxwV8AQY1Ft4Ffdvrgej-gbEak7N30-lIIMfYqe53748CC17TRVaGka0Xw7anxr3lGCcdc5RZcb-0ex33oIRAz5ce0V1San2lzVMv7w_GLdB7dDgUAe6eOx9-xs6K07kLNHwLKe98jBPYIuQpd-KU23kGZNPQhTrqwQuPL-AHccsOiMuBvomepPkDb_KmWiPxzbwvUyFGkpFNkFCfdId4AU9OHnFvVS4DRS2g6MMKBNbmw"/>
+            </div>
+            <p class="label-caps news-meta">Research • 2 Days Ago</p>
+            <h3 class="news-title">New Study: Reforestation and Soil Health Interdependence</h3>
+            <p class="news-desc">Our latest white paper reveals how specific native tree combinations can accelerate soil nutrient recovery by up to 40%.</p>
+          </a>
+
+          <!-- News Card 2 -->
+          <a class="news-card" href="#">
+            <div class="news-img-wrapper">
+              <img alt="Diverse smiling volunteers in EcoShield t-shirts beach cleanup" class="news-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBe53RzofJrGaMQS9LwXxKF_KQf4JIHIKVcowZmwBnBZbS0_6-Yxs8WFlnbnnX8PjNyeZ8AJuGPZa6SnVdQC1mC78XZiySvbZN6y7UKGmUrUBsOSPNWoNwIs5Ob3dY_apODDTg9We1LkcOK2HrtC1dcIgRy-KQ-1pPwki-NDQG0elPIVVTE4YGcEMRhAARPe8Se6JSth5mXRIKvIAnGv57e7u8U1-qPv8j-aSE6-intfmfnIDGCfjgGbEd27BiUSvAgsnAYNDTWXg"/>
+            </div>
+            <p class="label-caps news-meta">Community • 5 Days Ago</p>
+            <h3 class="news-title">Summer Youth Program Hits Record Enrollment</h3>
+            <p class="news-desc">Over 5,000 students have signed up for our global internship program focusing on climate resilience.</p>
+          </a>
+
+          <!-- News Card 3 -->
+          <a class="news-card" href="#">
+            <div class="news-img-wrapper">
+              <img alt="Glacier reflection in valley lake under warm dawn light" class="news-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBC9wlxHEZADRtsEgepnljTChW87rfoc5hWCpfwDs9gz7ftblKT3gQCYQtZX3nYnfMvhNhl7PjszgCkmRQMIYGPwu0eTzTXdvgUHSu5Py2-N9FzTLHj7orTsi2BB_uE0_iq95r7m--2biQTnod_PdK582MrotW4ULdsnnToqUfYtdosE9RImTu-g1OKflYIRSkW1l9e9Nfs60ZHPx7dIjLSPeu9bUZGNqPxOtnDmJUFrJLyBGvLNjfwzJjF0lWRVn13082Tdz--Q"/>
+            </div>
+            <p class="label-caps news-meta">Advocacy • 1 Week Ago</p>
+            <h3 class="news-title">Policy Update: New Protected Zone in the Highlands</h3>
+            <p class="news-desc">The regional government has officially designated 50,000 hectares as a 'Zero-Impact' conservation zone.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Subscription -->
+    <section class="container" style="margin-bottom: var(--section-gap-desktop);">
+      <div class="newsletter-card reveal-fade">
+        <div class="newsletter-content">
+          <h2 class="title-lg">Join the Movement</h2>
+          <p class="body-lg">Get weekly updates on conservation progress, scientific breakthroughs, and ways you can help.</p>
+        </div>
+        <div class="newsletter-form-wrapper">
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+            <input class="newsletter-input" placeholder="Your email address" type="email" required/>
+            <button class="btn btn-accent" type="submit">Subscribe Now</button>
+          </form>
+          <p class="newsletter-disclaimer label-caps">By subscribing, you agree to our Privacy Policy and Terms of Service.</p>
+        </div>
+        <div class="newsletter-glow-1"></div>
+        <div class="newsletter-glow-2"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a class="footer-logo" href="./index.html">EcoShield</a>
+        <p class="footer-desc">Empowering the world to protect and restore the natural systems that support all life on Earth.</p>
+        <div class="footer-socials">
+          <a class="social-link" href="#" aria-label="Social Link Public"><span class="material-symbols-outlined">public</span></a>
+          <a class="social-link" href="#" aria-label="Social Link Mail"><span class="material-symbols-outlined">alternate_email</span></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4 class="label-caps footer-title">Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="./programs.html">Programs</a></li>
+          <li><a href="./impact.html">Impact Reports</a></li>
+          <li><a href="./index.html">Newsroom</a></li>
+          <li><a href="./about.html">About Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="label-caps footer-title">Resources</h4>
+        <ul class="footer-links">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Annual Reports</a></li>
+          <li><a href="#">Media Kit</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="label-caps footer-title">Live Tracking</h4>
+        <div class="footer-card">
+          <p class="footer-counter" data-start="12452192">12,452,192</p>
+          <p class="footer-counter-label">Live Tree Counter</p>
+          <div class="footer-counter-status">
+            <span class="pulse-dot"></span>
+            <span class="status-text">Updating Real-time</span>
+          </div>
+        </div>
+        <p class="footer-copy">© 2026 EcoShield Protection Organization. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Micro-Interaction -->
+  <button class="back-to-top" aria-label="Back to top">
+    <span class="material-symbols-outlined">arrow_upward</span>
+  </button>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

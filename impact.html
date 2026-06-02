@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Our Impact &amp; Data | EcoShield</title>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+  <link rel="stylesheet" href="./style.css"/>
+</head>
+<body>
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="sticky-header">
+    <div class="container nav-container">
+      <a class="logo" href="./index.html">EcoShield</a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./programs.html">Programs</a></li>
+          <li><a href="./impact.html" class="active">Impact</a></li>
+          <li><a href="./about.html">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-secondary">Volunteer</button>
+        <button class="btn btn-accent">Donate Now</button>
+      </div>
+
+      <button class="mobile-nav-toggle" aria-expanded="false" aria-label="Toggle Navigation">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay Menu -->
+  <div class="mobile-menu-overlay">
+    <ul class="mobile-menu-links">
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./programs.html">Programs</a></li>
+      <li><a href="./impact.html">Impact</a></li>
+      <li><a href="./about.html">About</a></li>
+    </ul>
+    <div class="mobile-menu-actions">
+      <button class="btn btn-white">Volunteer</button>
+      <button class="btn btn-accent">Donate Now</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- Impact Hero -->
+    <section class="impact-hero">
+      <div class="container">
+        <span class="label-caps" style="color: var(--color-secondary-fixed); margin-bottom: 1.5rem; display: inline-block;">Scientific Authority</span>
+        <h1 class="title-xl">Conservation Impact &amp; Metrics</h1>
+        <p class="body-lg">Explore our real-time scientific reporting datasets and track our global efforts in saving native ecosystems.</p>
+      </div>
+    </section>
+
+    <!-- Map Dashboard Widget -->
+    <section class="section-gap">
+      <div class="container">
+        
+        <div class="dashboard-grid">
+          
+          <!-- Map Container -->
+          <div class="dashboard-card reveal-slide-left">
+            <h2 class="title-md dashboard-card-title">
+              Active Conservation Sites
+              <span class="label-caps" style="font-size: 0.7rem; background-color: var(--color-surface-container); padding: 0.35rem 0.75rem; border-radius: var(--radius-full); font-weight: normal; color: var(--color-outline);">Hover a Pin to Inspect</span>
+            </h2>
+            
+            <div class="map-svg-container">
+              <!-- Stylized World Map -->
+              <svg class="world-map" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+                <!-- North America -->
+                <path class="map-land" d="M 50,100 L 150,80 L 180,120 L 140,200 L 110,230 L 90,190 Z" />
+                <!-- South America -->
+                <path class="map-land" d="M 120,230 L 160,250 L 180,310 L 150,380 L 130,320 Z" />
+                <!-- Africa -->
+                <path class="map-land" d="M 360,180 L 440,160 L 460,220 L 430,280 L 390,320 L 370,250 Z" />
+                <!-- Eurasia -->
+                <path class="map-land" d="M 320,100 L 450,50 L 600,45 L 680,80 L 650,160 L 580,220 L 480,160 L 360,130 Z" />
+                <!-- Australia -->
+                <path class="map-land" d="M 620,280 L 680,290 L 690,340 L 630,330 Z" />
+                <!-- Greenland -->
+                <path class="map-land" d="M 220,50 L 260,30 L 280,60 L 230,80 Z" />
+              </svg>
+
+              <!-- Hotspot 1: Siberian Taiga -->
+              <div class="map-hotspot" style="left: 68%; top: 22%;" data-location="Siberian Taiga Zone" data-trees="3.2M" data-species="12" data-acres="600k">
+                <div class="hotspot-ring">
+                  <div class="hotspot-dot"></div>
+                </div>
+              </div>
+
+              <!-- Hotspot 2: Congo Basin -->
+              <div class="map-hotspot" style="left: 51%; top: 58%;" data-location="Congo Rainforest Basin" data-trees="4.5M" data-species="28" data-acres="850k">
+                <div class="hotspot-ring">
+                  <div class="hotspot-dot"></div>
+                </div>
+              </div>
+
+              <!-- Hotspot 3: Amazon Basin -->
+              <div class="map-hotspot" style="left: 20%; top: 68%;" data-location="Amazon Rainforest Project" data-trees="4.1M" data-species="34" data-acres="700k">
+                <div class="hotspot-ring">
+                  <div class="hotspot-dot"></div>
+                </div>
+              </div>
+
+              <!-- Hotspot 4: Great Barrier Reef -->
+              <div class="map-hotspot" style="left: 81%; top: 78%;" data-location="Great Barrier Marine Shield" data-trees="N/A (Marine)" data-species="18" data-acres="250k">
+                <div class="hotspot-ring">
+                  <div class="hotspot-dot"></div>
+                </div>
+              </div>
+
+              <!-- Tooltip element -->
+              <div class="map-tooltip" id="mapTooltip">
+                <div class="tooltip-location">Location</div>
+                <div class="tooltip-stat">Trees Planted: <span class="tooltip-val" data-tip="trees">0</span></div>
+                <div class="tooltip-stat">Species Protected: <span class="tooltip-val" data-tip="species">0</span></div>
+                <div class="tooltip-stat">Acres Reforested: <span class="tooltip-val" data-tip="acres">0</span></div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Counter Card Side -->
+          <div class="dashboard-card reveal-slide-right" style="display: flex; flex-direction: column; justify-content: center; background-color: var(--color-primary-container); color: white;">
+            <span class="label-caps" style="color: var(--color-secondary-container); margin-bottom: 1rem;">Reforestation Counter</span>
+            <h3 class="title-lg" style="margin-bottom: 2rem;">Real-Time Global Tree Plantings</h3>
+            
+            <p class="footer-counter" data-start="12452192" style="font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; color: white; letter-spacing: -0.03em; margin-bottom: 0.5rem;">12,452,192</p>
+            <p class="label-caps" style="color: var(--color-on-primary-container); margin-bottom: 2rem;">Trees and saplings in protected regions</p>
+            
+            <div class="footer-counter-status" style="margin-top: 0;">
+              <span class="pulse-dot"></span>
+              <span class="status-text" style="color: white; opacity: 0.8;">Syncing with field sensors</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Self-drawing Charts Grid -->
+        <div class="charts-grid">
+          
+          <!-- Chart 1: Line Chart -->
+          <div class="chart-card reveal-slide-left">
+            <h3 class="title-md" style="color: var(--color-primary);">Carbon Dioxide Reduction Trend</h3>
+            <p class="body-md" style="color: var(--color-on-surface-variant); margin-top: 0.5rem;">Cumulative metric tons of CO2 offset annually (in thousands).</p>
+            
+            <div class="chart-container">
+              <svg class="chart-svg" viewBox="0 0 500 200">
+                <!-- X & Y Axes Grid -->
+                <line x1="40" y1="170" x2="480" y2="170" stroke="var(--color-surface-container-high)" stroke-width="1"></line>
+                <line x1="40" y1="120" x2="480" y2="120" stroke="var(--color-surface-container-high)" stroke-width="1"></line>
+                <line x1="40" y1="70" x2="480" y2="70" stroke="var(--color-surface-container-high)" stroke-width="1"></line>
+                <line x1="40" y1="20" x2="480" y2="20" stroke="var(--color-surface-container-high)" stroke-width="1"></line>
+                
+                <!-- Path Line (Curve) -->
+                <path class="chart-line" d="M 50,150 Q 150,135 250,90 T 450,30" />
+                
+                <!-- Data Nodes -->
+                <circle cx="50" cy="150" r="5" fill="var(--color-secondary)"></circle>
+                <circle cx="150" cy="132" r="5" fill="var(--color-secondary)"></circle>
+                <circle cx="250" cy="90" r="5" fill="var(--color-secondary)"></circle>
+                <circle cx="350" cy="55" r="5" fill="var(--color-secondary)"></circle>
+                <circle cx="450" cy="30" r="5" fill="var(--color-secondary)"></circle>
+              </svg>
+            </div>
+            
+            <div style="display: flex; justify-content: space-between; padding: 0 1rem; font-size: 0.8rem; color: var(--color-outline); margin-top: 1rem;">
+              <span>2021 (90k tons)</span>
+              <span>2022 (120k tons)</span>
+              <span>2023 (210k tons)</span>
+              <span>2024 (330k tons)</span>
+              <span>2025 (450k tons)</span>
+            </div>
+          </div>
+
+          <!-- Chart 2: Bar Chart -->
+          <div class="chart-card reveal-slide-right">
+            <h3 class="title-md" style="color: var(--color-primary);">Reforested Land Preservation</h3>
+            <p class="body-md" style="color: var(--color-on-surface-variant); margin-top: 0.5rem;">Cumulative reforested area secured under legal protection (in millions of acres).</p>
+            
+            <div class="chart-container">
+              <div class="chart-bar-group">
+                <div class="chart-bar-wrapper">
+                  <div class="chart-bar" data-height="20%" style="background-color: var(--color-primary-container);"></div>
+                  <span class="chart-bar-label">2021</span>
+                </div>
+                <div class="chart-bar-wrapper">
+                  <div class="chart-bar" data-height="40%" style="background-color: var(--color-primary-container);"></div>
+                  <span class="chart-bar-label">2022</span>
+                </div>
+                <div class="chart-bar-wrapper">
+                  <div class="chart-bar" data-height="60%" style="background-color: var(--color-primary-container);"></div>
+                  <span class="chart-bar-label">2023</span>
+                </div>
+                <div class="chart-bar-wrapper">
+                  <div class="chart-bar" data-height="80%" style="background-color: var(--color-primary-container);"></div>
+                  <span class="chart-bar-label">2024</span>
+                </div>
+                <div class="chart-bar-wrapper">
+                  <div class="chart-bar" data-height="100%" style="background-color: var(--color-primary-container);"></div>
+                  <span class="chart-bar-label">2025</span>
+                </div>
+              </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 1.5rem; font-size: 0.8rem; color: var(--color-outline);">
+              <span>Max target capacity: 2.4M acres secured</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a class="footer-logo" href="./index.html">EcoShield</a>
+        <p class="footer-desc">Empowering the world to protect and restore the natural systems that support all life on Earth.</p>
+        <div class="footer-socials">
+          <a class="social-link" href="#" aria-label="Social Link Public"><span class="material-symbols-outlined">public</span></a>
+          <a class="social-link" href="#" aria-label="Social Link Mail"><span class="material-symbols-outlined">alternate_email</span></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4 class="label-caps footer-title">Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="./programs.html">Programs</a></li>
+          <li><a href="./impact.html">Impact Reports</a></li>
+          <li><a href="./index.html">Newsroom</a></li>
+          <li><a href="./about.html">About Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="label-caps footer-title">Resources</h4>
+        <ul class="footer-links">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Annual Reports</a></li>
+          <li><a href="#">Media Kit</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="label-caps footer-title">Live Tracking</h4>
+        <div class="footer-card">
+          <p class="footer-counter" data-start="12452192">12,452,192</p>
+          <p class="footer-counter-label">Live Tree Counter</p>
+          <div class="footer-counter-status">
+            <span class="pulse-dot"></span>
+            <span class="status-text">Updating Real-time</span>
+          </div>
+        </div>
+        <p class="footer-copy">© 2026 EcoShield Protection Organization. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Micro-Interaction -->
+  <button class="back-to-top" aria-label="Back to top">
+    <span class="material-symbols-outlined">arrow_upward</span>
+  </button>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

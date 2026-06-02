@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Conservation Programs | EcoShield</title>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+  <link rel="stylesheet" href="./style.css"/>
+</head>
+<body>
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="sticky-header">
+    <div class="container nav-container">
+      <a class="logo" href="./index.html">EcoShield</a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./programs.html" class="active">Programs</a></li>
+          <li><a href="./impact.html">Impact</a></li>
+          <li><a href="./about.html">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-secondary">Volunteer</button>
+        <button class="btn btn-accent">Donate Now</button>
+      </div>
+
+      <button class="mobile-nav-toggle" aria-expanded="false" aria-label="Toggle Navigation">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay Menu -->
+  <div class="mobile-menu-overlay">
+    <ul class="mobile-menu-links">
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./programs.html">Programs</a></li>
+      <li><a href="./impact.html">Impact</a></li>
+      <li><a href="./about.html">About</a></li>
+    </ul>
+    <div class="mobile-menu-actions">
+      <button class="btn btn-white">Volunteer</button>
+      <button class="btn btn-accent">Donate Now</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- Programs Hero -->
+    <section class="programs-hero">
+      <div class="container">
+        <span class="label-caps" style="color: var(--color-secondary-fixed-dim); margin-bottom: 1.5rem; display: inline-block;">What We Do</span>
+        <h1 class="title-xl">Our Conservation Programs</h1>
+        <p class="body-lg">We deploy direct-action initiatives and scientific research across six continents to preserve critical habitats and species.</p>
+      </div>
+    </section>
+
+    <!-- Filter Section & Program Cards -->
+    <section class="section-gap">
+      <div class="container">
+        
+        <!-- Interactive Filtering Buttons -->
+        <div class="filter-container reveal-fade">
+          <button class="filter-btn active" data-filter="all">All Initiatives</button>
+          <button class="filter-btn" data-filter="forests">Forests &amp; Land</button>
+          <button class="filter-btn" data-filter="oceans">Oceans &amp; Water</button>
+          <button class="filter-btn" data-filter="wildlife">Wildlife Corridors</button>
+        </div>
+
+        <!-- Programs List Grid -->
+        <div class="programs-list reveal-stagger">
+          
+          <!-- Program 1: forests -->
+          <article class="program-card" data-category="forests">
+            <div class="program-img-wrapper">
+              <span class="program-tag">Forests</span>
+              <img alt="Aerial reforestation planting saplings landscape" class="program-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHjv4ihSEmBx-4VjJKNIMsMeRPKzmQl_s7Rp0gEVFfDeScarUwDzhVGktXk_9z_M-TFBi8PGVa2UbtaR4oWUZRnopnvgko-0aH3mDdvmTpGxygw9CA69tRAN9G3BnSlhCzbqyVpfNy2xOgooULgOimftoTT8_sMMVIE_ibTlqG16EaZn48oPWaxFxI_xPa1cPIb7TKWYOsd3XJLMKxDweKoDC6U9cV9dKfe-ReRQB1x2WrRj3nQ7R7x_9vrX08EUaUToXoTk80Gw"/>
+            </div>
+            <div class="program-card-content">
+              <h3 class="title-md program-card-title">The Billion Tree Project</h3>
+              <p class="program-card-desc">Restoring biodiversity hotspots across six continents through localized, native tree planting programs.</p>
+              <div class="program-card-metrics">
+                <div class="progress-bar-container">
+                  <div class="progress-bar-fill" data-percentage="72"></div>
+                </div>
+                <div class="progress-bar-labels">
+                  <span>720,000 Planted</span>
+                  <span>Goal: 1M Trees</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Program 2: wildlife -->
+          <article class="program-card" data-category="wildlife">
+            <div class="program-img-wrapper">
+              <span class="program-tag">Wildlife</span>
+              <img alt="Giant Panda in bamboo forest mountain habitat" class="program-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxQ93Z8sWKo-JlAWP36goP8COke68j9plzBiQ6LzGaP39LHwXhvgecVf_YnYnwsv5V5AYpdNJEOktUTWzoqrx8gJTjrHLn75hnWjRfq7zWYdRj1WHtKSu8-7WVreGt_z_qJZr0Mp97ZS9HTgjAN71lbU196dj1R68JaXn5Tkatr0XYK2UWlow_Qk3B5PUl8qc9MGbD2QtwSAyZEro5dlImAOugkEDm4h8PvNdEQ4V3HXG2-xiarkfIE-O1fvcANC2UilxMUjAm_A"/>
+            </div>
+            <div class="program-card-content">
+              <h3 class="title-md program-card-title">Wildlife Corridors</h3>
+              <p class="program-card-desc">Protecting endangered species by securing safe migratory pathways, avoiding fragmentation from cities.</p>
+              <div class="program-card-metrics">
+                <div class="progress-bar-container">
+                  <div class="progress-bar-fill" data-percentage="55"></div>
+                </div>
+                <div class="progress-bar-labels">
+                  <span>1,100 Miles Secured</span>
+                  <span>Goal: 2,000 Miles</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Program 3: oceans -->
+          <article class="program-card" data-category="oceans">
+            <div class="program-img-wrapper">
+              <span class="program-tag">Oceans</span>
+              <img alt="Solar-powered ocean cleanup vessel operating in turquoise bay reef" class="program-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQ2hKvxT6VLU3NFaHpetzuvhsLLY556OHy3o_KTASHrfgFnxxAp3-HvQNVG90Xvwzn2FPLRXSVmdV6VZcQv1LGlN00cYOaEL_kjHMUlggq0FxhMI6KfBjFQUYGbcvQC1Rwkc3ENFD6EEMOEvxaREnpmzksTw4qYzydyUAMHsmJHu60FEh81PCKi4JKEQbJ9JmDQGUiX0b0WM24Ftuq7UB8uQ1of16iK0b0VC4sL4mCWWYNvE52tCCL83BVEdrDSdq3-WFjlb6NtQ"/>
+            </div>
+            <div class="program-card-content">
+              <h3 class="title-md program-card-title">Ocean Shield</h3>
+              <p class="program-card-desc">Advanced filtration and community clean-up initiatives for marine health, protecting reefs and clean water.</p>
+              <div class="program-card-metrics">
+                <div class="progress-bar-container">
+                  <div class="progress-bar-fill" data-percentage="88"></div>
+                </div>
+                <div class="progress-bar-labels">
+                  <span>3.5M Tons Cleaned</span>
+                  <span>Goal: 4M Tons</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Program 4: forests -->
+          <article class="program-card" data-category="forests">
+            <div class="program-img-wrapper">
+              <span class="program-tag">Forests</span>
+              <img alt="Dense green forest with sun rays shining through trees" class="program-img" src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=800&q=80"/>
+            </div>
+            <div class="program-card-content">
+              <h3 class="title-md program-card-title">Canopy Preservation</h3>
+              <p class="program-card-desc">Preventing logging in critical rainforest sanctuaries and monitoring using state-of-the-art satellite tracking.</p>
+              <div class="program-card-metrics">
+                <div class="progress-bar-container">
+                  <div class="progress-bar-fill" data-percentage="40"></div>
+                </div>
+                <div class="progress-bar-labels">
+                  <span>200k Acres Tracked</span>
+                  <span>Goal: 500k Acres</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Program 5: oceans -->
+          <article class="program-card" data-category="oceans">
+            <div class="program-img-wrapper">
+              <span class="program-tag">Oceans</span>
+              <img alt="Sea turtle swimming in clear blue ocean water" class="program-img" src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80"/>
+            </div>
+            <div class="program-card-content">
+              <h3 class="title-md program-card-title">Marine Life Rescue</h3>
+              <p class="program-card-desc">Deploying ocean patrol vessels to assist tangled animals and enforcing zero-fishing boundaries near critical reefs.</p>
+              <div class="program-card-metrics">
+                <div class="progress-bar-container">
+                  <div class="progress-bar-fill" data-percentage="95"></div>
+                </div>
+                <div class="progress-bar-labels">
+                  <span>42 sanctuaries established</span>
+                  <span>Goal: 45 sanctuaries</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Program 6: wildlife -->
+          <article class="program-card" data-category="wildlife">
+            <div class="program-img-wrapper">
+              <span class="program-tag">Wildlife</span>
+              <img alt="Young deer standing in a sunny clearing of forest" class="program-img" src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=80"/>
+            </div>
+            <div class="program-card-content">
+              <h3 class="title-md program-card-title">Safe Crossings</h3>
+              <p class="program-card-desc">Constructing landscaped overpasses and underpasses across major motorways to connect fragmented forest paths.</p>
+              <div class="program-card-metrics">
+                <div class="progress-bar-container">
+                  <div class="progress-bar-fill" data-percentage="65"></div>
+                </div>
+                <div class="progress-bar-labels">
+                  <span>13 Bridges Built</span>
+                  <span>Goal: 20 Bridges</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Interactive SVG Chart Widget -->
+        <div class="chart-widget reveal-fade">
+          <div class="chart-visual">
+            <svg class="donut-svg" viewBox="0 0 250 250">
+              <circle class="donut-bg" cx="125" cy="125" r="100"></circle>
+              <!-- Segment 1: Reforestation (50%) -->
+              <circle class="donut-segment donut-segment-1" cx="125" cy="125" r="100" data-percentage="50" stroke-dasharray="0 628.318" stroke-dashoffset="0"></circle>
+              <!-- Segment 2: Oceans (30%) - offset by 50% of circle = 314.159 -->
+              <circle class="donut-segment donut-segment-2" cx="125" cy="125" r="100" data-percentage="30" stroke-dasharray="0 628.318" stroke-dashoffset="-314.159"></circle>
+              <!-- Segment 3: Operations (20%) - offset by 80% of circle = 502.654 -->
+              <circle class="donut-segment donut-segment-3" cx="125" cy="125" r="100" data-percentage="20" stroke-dasharray="0 628.318" stroke-dashoffset="-502.654"></circle>
+            </svg>
+          </div>
+          
+          <div class="chart-info">
+            <span class="label-caps section-tag" style="margin-bottom: 0.5rem; display: inline-block;">Transparency</span>
+            <h2 class="title-lg chart-title">How Funds Are Allocated</h2>
+            <p class="body-md" style="color: var(--color-on-surface-variant); margin-bottom: 2rem;">Every donation is fully tracked. We maximize efficiency by directing 80% of all funds directly to program deployment in field locations.</p>
+            
+            <div class="chart-legend">
+              <div class="legend-item">
+                <div class="legend-color forest"></div>
+                <div class="legend-label-group">
+                  <span class="body-md legend-name">Reforestation &amp; Land Protection</span>
+                  <span class="body-md legend-pct">50%</span>
+                </div>
+              </div>
+              <div class="legend-item">
+                <div class="legend-color blue"></div>
+                <div class="legend-label-group">
+                  <span class="body-md legend-name">Marine Operations &amp; Filtration</span>
+                  <span class="body-md legend-pct">30%</span>
+                </div>
+              </div>
+              <div class="legend-item">
+                <div class="legend-color orange"></div>
+                <div class="legend-label-group">
+                  <span class="body-md legend-name">Science Education &amp; Admin</span>
+                  <span class="body-md legend-pct">20%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a class="footer-logo" href="./index.html">EcoShield</a>
+        <p class="footer-desc">Empowering the world to protect and restore the natural systems that support all life on Earth.</p>
+        <div class="footer-socials">
+          <a class="social-link" href="#" aria-label="Social Link Public"><span class="material-symbols-outlined">public</span></a>
+          <a class="social-link" href="#" aria-label="Social Link Mail"><span class="material-symbols-outlined">alternate_email</span></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4 class="label-caps footer-title">Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="./programs.html">Programs</a></li>
+          <li><a href="./impact.html">Impact Reports</a></li>
+          <li><a href="./index.html">Newsroom</a></li>
+          <li><a href="./about.html">About Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="label-caps footer-title">Resources</h4>
+        <ul class="footer-links">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Annual Reports</a></li>
+          <li><a href="#">Media Kit</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="label-caps footer-title">Live Tracking</h4>
+        <div class="footer-card">
+          <p class="footer-counter" data-start="12452192">12,452,192</p>
+          <p class="footer-counter-label">Live Tree Counter</p>
+          <div class="footer-counter-status">
+            <span class="pulse-dot"></span>
+            <span class="status-text">Updating Real-time</span>
+          </div>
+        </div>
+        <p class="footer-copy">© 2026 EcoShield Protection Organization. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Micro-Interaction -->
+  <button class="back-to-top" aria-label="Back to top">
+    <span class="material-symbols-outlined">arrow_upward</span>
+  </button>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
